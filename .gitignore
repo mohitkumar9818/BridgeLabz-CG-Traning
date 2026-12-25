@@ -1,16 +1,31 @@
-# Python
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.mypy_cache/
+*$py.class
+
+# Virtual environments
 .venv/
 venv/
+env/
 
-# Jupyter
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
 .ipynb_checkpoints/
 
-# IDE and OS files
+# Visual Studio Code
 .vscode/
-.idea/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Environment and local configuration
+.env
+.env.*
+*.local

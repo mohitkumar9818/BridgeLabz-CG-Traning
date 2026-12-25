@@ -1,0 +1,58 @@
+19. Number Triangle Pascal Rows Builder (5 Rows)
+Scenario
+Math teacher Anita draws 5 symmetrical rows of Pascal's counting triangle on the chalkboard: Row 1 is [1], Row 2 is [1, 1], Row 3 is [1, 2, 1], and every inner entry equals the sum of the two entries directly above it.
+Construct all 5 rows neatly and display each row.
+1. Outer Edges: Every row starts and ends with 1.
+2. Inner Rule: Entry (r, c) equals (r-1, c-1) plus (r-1, c).
+Problem Requirement
+Generate and print the first 5 rows of Pascal's number triangle.
+Sample Input
+
+
+Rows: 5
+Sample Output
+
+
+1
+1 1
+1 2 1
+1 3 3 1
+1 4 6 4 1
+
+
+20. Daily Profit Best Unbroken Streak Total
+Scenario
+Shop owner Harish records daily net profit/loss across 8 bumpy days: [-2, 1, -3, 4, -1, 2, 1, -5] hundreds. He wants to know the highest combined total earned across any single unbroken run of consecutive days.
+Track current streak sum resetting to current day whenever adding yesterday makes things worse, keeping the all-time best streak seen.
+1. Extend or Restart: Choose max(current day alone, running streak + current day).
+2. Peak Total: Save and print the maximum unbroken streak total.
+Problem Requirement
+Find the largest sum earned across any contiguous stretch of daily profit/loss entries.
+Sample Input
+
+
+Daily Profit/Loss: [-2, 1, -3, 4, -1, 2, 1, -5]
+Sample Output
+
+
+Best Unbroken Streak Total: 6
+
+21. Grid Row-Zero Cleaner (Without Chain Reaction)
+Scenario
+At GridLogic, a 3-by-3 status sheet ([[1,1,1],[1,0,1],[1,1,1]]) flags failed sectors using 0. Whenever a 0 appears, its entire row and entire column must turn to 0—careful not to turn the whole sheet into zeros accidentally while sweeping!
+First record which rows and columns hold an original 0, then apply the zeroing cleanly in a second pass.
+1. Two-Pass Rule: Record zero rows and zero columns separately before overwriting.
+2. Print: Display all 3 updated rows.
+Problem Requirement
+Zero out every row and column containing an original 0 inside a 3-by-3 grid without cascading.
+Sample Input
+
+
+Grid: [[1, 1, 1], [1, 0, 1], [1, 1, 1]]
+Sample Output
+
+
+[1, 0, 1]
+[0, 0, 0]
+[1, 0, 1]
+
