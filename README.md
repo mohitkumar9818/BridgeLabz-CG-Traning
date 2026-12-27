@@ -1,4 +1,4 @@
-# BridgeLabz CG Training
+# BridgeLabz CG Training 
 
 This repository documents the BridgeLabz Capgemini training exercises organized by day.
 
