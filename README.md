@@ -1,6 +1,6 @@
 # BridgeLabz CG Training
 
-This repository documents the BridgeLabz coding training exercises organized by day. It currently contains Python exercise prompts and solution files for 23 practical problems covering conditionals, loops, calculations, arrays, matrices, and string- and data-processing scenarios.
+This repository documents the BridgeLabz Capgemini training exercises organized by day.
 
 ## Training Schedule
 
